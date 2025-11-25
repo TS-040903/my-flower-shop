@@ -1,0 +1,26 @@
+.banner {  
+    color: white;  
+    padding: 330px 750px 185px 0;
+}
+
+h1 {  
+    font-size: 80px;
+}
+
+.banner p {  
+    margin: 30px auto 60px;  
+    font-size: 1.56rem;  
+    max-width: 495px;
+}
+
+a.book {  
+    display: block;  
+    max-width: 312px;  
+    max-height: 60px;  
+    line-height: 60px;  
+    margin: 0 auto;  
+    font-size: 1.25rem;  
+    font-weight: 500;  
+    border-color: white;  
+    border: 1px solid;
+}

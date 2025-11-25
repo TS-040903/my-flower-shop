@@ -1,0 +1,13 @@
+.about-us {  
+    padding: 100px 0;
+}
+
+h2 {  
+    font-size: 45px;
+}
+
+.about-us p {  
+    font-size: 30px;  
+    max-width: 600px;  
+    margin: 20px auto;
+}

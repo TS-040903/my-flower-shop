@@ -1,0 +1,42 @@
+.footer {  
+    padding: 80px 0;  
+    color: white;  
+    background-color: rgb(59, 79, 77);
+}
+
+.footer h2 {  
+    margin-bottom: 20px;
+}
+
+.footer p {  
+    font-size: 25px;  
+    margin-top: 20px;
+}
+
+.social {  
+    display: flex;  
+    justify-content: center;  
+    align-items: center;  
+    margin-top: 60px;
+}
+
+.social a {   
+    color: #262626;
+    background-color: white;  
+    border-radius: 50%;  
+    width: 50px;  
+    height: 50px;  
+    line-height: 50px;  
+    font-size: 20px;
+}
+
+  
+
+.social a:not(:last-child) {  
+    margin-right: 10px;
+}
+
+.contacts {  
+    font-size: 25px;  
+    margin: 20px 0;
+}

@@ -1,0 +1,12 @@
+.back-to-top {  
+    position: fixed;  
+    bottom: 20px;  
+    right: 50px;  
+    border-radius: 50%;  
+    background-color: rgba(61, 60, 60, 0.5);  
+    width: 70px;  
+    height: 70px;  
+    line-height: 70px;  
+    font-size: 1.75rem;  
+    transition: background-color 0.5s;
+  }
